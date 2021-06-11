@@ -1,0 +1,7 @@
+Welcome to the Discord Plays Pokemon wiki!
+
+This is a project by Lyrasaurus Rose aiming to allow people to do "Twitch Plays Pokemon" with their friends in Discord!
+
+For Setup Instructions, go here
+
+For cool stuff that you can do in addition to the basics, see here
